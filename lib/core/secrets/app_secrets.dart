@@ -1,0 +1,4 @@
+class AppSecrets{
+  static const String supabaseUrl = 'https://tdmjoexdqiacscctcjuf.supabase.co';
+  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRkbWpvZXhkcWlhY3NjY3RjanVmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk1NTI4OTgsImV4cCI6MjA3NTEyODg5OH0.fnbBoIE2MDaI8oMw6q6xXerlT6FAvFFIdZ2f10uECe4';
+}
